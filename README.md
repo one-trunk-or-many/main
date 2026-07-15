@@ -307,7 +307,7 @@ Column schema for `metrics.csv` and `null_distribution.csv`:
 
 | Topic | Document |
 |---|---|
-| Project page (source of truth) | <https://arthur-mrgt.github.io/one-trunk-or-many/> |
+| Project page (source of truth) | <https://one-trunk-or-many.github.io/> |
 | Datasets and 4M model setup | [`docs/data.md`](docs/data.md) |
 | Pipeline stages and extension points | [`docs/pipeline.md`](docs/pipeline.md) |
 | Hydra config layout and overrides | [`docs/configs.md`](docs/configs.md) |
