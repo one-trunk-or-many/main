@@ -1,9 +1,9 @@
 # One Trunk or Many?
 
-**Probing Representational Convergence in the 4M Multimodal Encoder.**
+**Probing Representational Convergence in Multimodal Encoders.**
 
 Project page (source of truth for results and figures):
-<https://arthur-mrgt.github.io/one-trunk-or-many/>
+<https://one-trunk-or-many.github.io/>
 
 EPFL CS-503 *Visual Intelligence*, Spring 2026 —
 Arthur Margeat, Adrien Clement, Martina Gatti, Albert Fares.
